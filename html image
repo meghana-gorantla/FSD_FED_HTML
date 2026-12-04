@@ -1,0 +1,10 @@
+
+<html>
+    <head>
+        <title> html image </title>
+    </head>
+    <body>
+        <h1> flower image </h1>
+        <img src="flower.jpg" alt="lotus" width="500" height="333">
+    </body>
+</html>

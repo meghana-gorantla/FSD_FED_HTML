@@ -1,0 +1,33 @@
+body
+{
+    background-color:  rebeccapurple;
+    font-family: Arial;
+    text-align: center;
+}
+/*styling of heading*/
+h1
+{
+    color: antiqueWhite;
+    font-size: 20px;
+}
+/*styling of paragraph*/
+p
+{
+    color: chartreuse;
+    font-size: 15px;
+}
+/*styling of second heading2*/
+h2
+{
+    color: crimson;
+    font-size: 18px;
+}
+button
+{
+    background-color: darkorange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
