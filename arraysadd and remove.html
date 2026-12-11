@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+
+    <title>arrays and remove</title>
+</head>
+<body>
+    <h2>adding and removing elements</h2>
+    <script>
+        let fruits = ["Apple", , "Mango", "Orange"];
+        document.write(fruits);
+        //adding an element
+        fruits.push("Apple");
+        document.write(fruits);
+
+        //removing the last element
+        fruits.pop();
+        document.write(fruits);
+        console.log(fruits);
+
+        //removing the first element
+        fruits.shift();
+        //Adds at the first place
+        fruits.unshift("Apple");
+
+        document.write(fruits[2]+"<br>");
+    </script>
+</body>
+</html>
